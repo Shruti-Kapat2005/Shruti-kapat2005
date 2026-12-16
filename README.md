@@ -6,7 +6,7 @@
 ### Aspiring Software Developer | Java | Python | Generative AI
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+%7C+Python+Developer;DSA+%26+Problem+Solving;Exploring+Generative+AI;Building+Real+World+Projects" />
-
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true" />
 </div>
 
 ---
